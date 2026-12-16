@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 642" width="960" height="642" font-family="Georgia,serif">
+  <rect width="960" height="642" fill="#f7f3e8"/>
+  <text x="40" y="44" font-size="26" font-weight="bold" fill="#293241">ARA 843 · Motion Graphics — timeline da vinheta</text>
+  <text x="40" y="68" font-size="14" fill="#5a6472">cena “Vinheta da marca ARA” · 4s em loop · 10 trilhas · 30 keyframes (losangos)</text>
+  <line x1="170" y1="84" x2="170" y2="432" stroke="#cbbf9f" stroke-dasharray="3 4"/>
+  <text x="170" y="78" font-size="12" fill="#5a6472" text-anchor="middle">0s</text>
+  <line x1="357.5" y1="84" x2="357.5" y2="432" stroke="#cbbf9f" stroke-dasharray="3 4"/>
+  <text x="357.5" y="78" font-size="12" fill="#5a6472" text-anchor="middle">1s</text>
+  <line x1="545" y1="84" x2="545" y2="432" stroke="#cbbf9f" stroke-dasharray="3 4"/>
+  <text x="545" y="78" font-size="12" fill="#5a6472" text-anchor="middle">2s</text>
+  <line x1="732.5" y1="84" x2="732.5" y2="432" stroke="#cbbf9f" stroke-dasharray="3 4"/>
+  <text x="732.5" y="78" font-size="12" fill="#5a6472" text-anchor="middle">3s</text>
+  <line x1="920" y1="84" x2="920" y2="432" stroke="#cbbf9f" stroke-dasharray="3 4"/>
+  <text x="920" y="78" font-size="12" fill="#5a6472" text-anchor="middle">4s</text>
+  <rect x="170" y="92" width="750" height="28" fill="#e4572e" opacity="0.08"/>
+  <text x="158" y="110" font-size="13" fill="#293241" text-anchor="end">circulo · x</text>
+  <line x1="170" y1="106" x2="920" y2="106" stroke="#e4572e" stroke-width="3" stroke-linecap="round"/>
+  <polygon points="170,99 177,106 170,113 163,106" fill="#fffdf4" stroke="#e4572e" stroke-width="2"/>
+  <polygon points="395,99 402,106 395,113 388,106" fill="#fffdf4" stroke="#e4572e" stroke-width="2"/>
+  <polygon points="920,99 927,106 920,113 913,106" fill="#fffdf4" stroke="#e4572e" stroke-width="2"/>
+  <text x="926" y="110" font-size="11" font-style="italic" fill="#5a6472">back-out</text>
+  <rect x="170" y="126" width="750" height="28" fill="#1d7874" opacity="0.08"/>
+  <text x="158" y="144" font-size="13" fill="#293241" text-anchor="end">circulo · escala</text>
+  <line x1="170" y1="140" x2="920" y2="140" stroke="#1d7874" stroke-width="3" stroke-linecap="round"/>
+  <polygon points="170,133 177,140 170,147 163,140" fill="#fffdf4" stroke="#1d7874" stroke-width="2"/>
+  <polygon points="395,133 402,140 395,147 388,140" fill="#fffdf4" stroke="#1d7874" stroke-width="2"/>
+  <polygon points="920,133 927,140 920,147 913,140" fill="#fffdf4" stroke="#1d7874" stroke-width="2"/>
+  <text x="926" y="144" font-size="11" font-style="italic" fill="#5a6472">back-out</text>
+  <rect x="170" y="160" width="750" height="28" fill="#f2b705" opacity="0.08"/>
+  <text x="158" y="178" font-size="13" fill="#293241" text-anchor="end">circulo · opacidade</text>
+  <line x1="170" y1="174" x2="920" y2="174" stroke="#f2b705" stroke-width="3" stroke-linecap="round"/>
+  <polygon points="170,167 177,174 170,181 163,174" fill="#fffdf4" stroke="#f2b705" stroke-width="2"/>
+  <polygon points="282.5,167 289.5,174 282.5,181 275.5,174" fill="#fffdf4" stroke="#f2b705" stroke-width="2"/>
+  <polygon points="920,167 927,174 920,181 913,174" fill="#fffdf4" stroke="#f2b705" stroke-width="2"/>
+  <text x="926" y="178" font-size="11" font-style="italic" fill="#5a6472">ease-out</text>
+  <rect x="170" y="194" width="750" height="28" fill="#293241" opacity="0.08"/>
+  <text x="158" y="212" font-size="13" fill="#293241" text-anchor="end">barra · escala</text>
+  <line x1="320" y1="208" x2="920" y2="208" stroke="#293241" stroke-width="3" stroke-linecap="round"/>
+  <polygon points="320,201 327,208 320,215 313,208" fill="#fffdf4" stroke="#293241" stroke-width="2"/>
+  <polygon points="620,201 627,208 620,215 613,208" fill="#fffdf4" stroke="#293241" stroke-width="2"/>
+  <polygon points="920,201 927,208 920,215 913,208" fill="#fffdf4" stroke="#293241" stroke-width="2"/>
+  <text x="926" y="212" font-size="11" font-style="italic" fill="#5a6472">ease-in-out</text>
+  <rect x="170" y="228" width="750" height="28" fill="#7fb069" opacity="0.08"/>
+  <text x="158" y="246" font-size="13" fill="#293241" text-anchor="end">barra · opacidade</text>
+  <line x1="320" y1="242" x2="920" y2="242" stroke="#7fb069" stroke-width="3" stroke-linecap="round"/>
+  <polygon points="320,235 327,242 320,249 313,242" fill="#fffdf4" stroke="#7fb069" stroke-width="2"/>
+  <polygon points="395,235 402,242 395,249 388,242" fill="#fffdf4" stroke="#7fb069" stroke-width="2"/>
+  <polygon points="920,235 927,242 920,249 913,242" fill="#fffdf4" stroke="#7fb069" stroke-width="2"/>
+  <text x="926" y="246" font-size="11" font-style="italic" fill="#5a6472">linear</text>
+  <rect x="170" y="262" width="750" height="28" fill="#bc4b51" opacity="0.08"/>
+  <text x="158" y="280" font-size="13" fill="#293241" text-anchor="end">titulo · y</text>
+  <line x1="357.5" y1="276" x2="920" y2="276" stroke="#bc4b51" stroke-width="3" stroke-linecap="round"/>
+  <polygon points="357.5,269 364.5,276 357.5,283 350.5,276" fill="#fffdf4" stroke="#bc4b51" stroke-width="2"/>
+  <polygon points="582.5,269 589.5,276 582.5,283 575.5,276" fill="#fffdf4" stroke="#bc4b51" stroke-width="2"/>
+  <polygon points="920,269 927,276 920,283 913,276" fill="#fffdf4" stroke="#bc4b51" stroke-width="2"/>
+  <text x="926" y="280" font-size="11" font-style="italic" fill="#5a6472">ease-out</text>
+  <rect x="170" y="296" width="750" height="28" fill="#e4572e" opacity="0.08"/>
+  <text x="158" y="314" font-size="13" fill="#293241" text-anchor="end">titulo · opacidade</text>
+  <line x1="357.5" y1="310" x2="920" y2="310" stroke="#e4572e" stroke-width="3" stroke-linecap="round"/>
+  <polygon points="357.5,303 364.5,310 357.5,317 350.5,310" fill="#fffdf4" stroke="#e4572e" stroke-width="2"/>
+  <polygon points="545,303 552,310 545,317 538,310" fill="#fffdf4" stroke="#e4572e" stroke-width="2"/>
+  <polygon points="920,303 927,310 920,317 913,310" fill="#fffdf4" stroke="#e4572e" stroke-width="2"/>
+  <text x="926" y="314" font-size="11" font-style="italic" fill="#5a6472">ease-out</text>
+  <rect x="170" y="330" width="750" height="28" fill="#1d7874" opacity="0.08"/>
+  <text x="158" y="348" font-size="13" fill="#293241" text-anchor="end">selo · rotacao</text>
+  <line x1="545" y1="344" x2="920" y2="344" stroke="#1d7874" stroke-width="3" stroke-linecap="round"/>
+  <polygon points="545,337 552,344 545,351 538,344" fill="#fffdf4" stroke="#1d7874" stroke-width="2"/>
+  <polygon points="845,337 852,344 845,351 838,344" fill="#fffdf4" stroke="#1d7874" stroke-width="2"/>
+  <polygon points="920,337 927,344 920,351 913,344" fill="#fffdf4" stroke="#1d7874" stroke-width="2"/>
+  <text x="926" y="348" font-size="11" font-style="italic" fill="#5a6472">bounce-out</text>
+  <rect x="170" y="364" width="750" height="28" fill="#f2b705" opacity="0.08"/>
+  <text x="158" y="382" font-size="13" fill="#293241" text-anchor="end">selo · y</text>
+  <line x1="545" y1="378" x2="920" y2="378" stroke="#f2b705" stroke-width="3" stroke-linecap="round"/>
+  <polygon points="545,371 552,378 545,385 538,378" fill="#fffdf4" stroke="#f2b705" stroke-width="2"/>
+  <polygon points="845,371 852,378 845,385 838,378" fill="#fffdf4" stroke="#f2b705" stroke-width="2"/>
+  <polygon points="920,371 927,378 920,385 913,378" fill="#fffdf4" stroke="#f2b705" stroke-width="2"/>
+  <text x="926" y="382" font-size="11" font-style="italic" fill="#5a6472">bounce-out</text>
+  <rect x="170" y="398" width="750" height="28" fill="#293241" opacity="0.08"/>
+  <text x="158" y="416" font-size="13" fill="#293241" text-anchor="end">selo · opacidade</text>
+  <line x1="545" y1="412" x2="920" y2="412" stroke="#293241" stroke-width="3" stroke-linecap="round"/>
+  <polygon points="545,405 552,412 545,419 538,412" fill="#fffdf4" stroke="#293241" stroke-width="2"/>
+  <polygon points="620,405 627,412 620,419 613,412" fill="#fffdf4" stroke="#293241" stroke-width="2"/>
+  <polygon points="920,405 927,412 920,419 913,412" fill="#fffdf4" stroke="#293241" stroke-width="2"/>
+  <text x="926" y="416" font-size="11" font-style="italic" fill="#5a6472">linear</text>
+  <text x="40" y="464" font-size="16" font-weight="bold" fill="#293241">Curvas de easing</text>
+  <rect x="40" y="478" width="128" height="96" fill="#fffdf4" stroke="#cbbf9f"/>
+  <polyline points="40,562.9231 44,560.6154 48,558.3077 52,556 56,553.6923 60,551.3846 64,549.0769 68,546.7692 72,544.4615 76,542.1538 80,539.8462 84,537.5385 88,535.2308 92,532.9231 96,530.6154 100,528.3077 104,526 108,523.6923 112,521.3846 116,519.0769 120,516.7692 124,514.4615 128,512.1538 132,509.8462 136,507.5385 140,505.2308 144,502.9231 148,500.6154 152,498.3077 156,496 160,493.6923 164,491.3846 168,489.0769" fill="none" stroke="#e4572e" stroke-width="2.5"/>
+  <text x="104" y="594" font-size="12" fill="#293241" text-anchor="middle">linear</text>
+  <rect x="192" y="478" width="128" height="96" fill="#fffdf4" stroke="#cbbf9f"/>
+  <polyline points="192,562.9231 196,562.9208 200,562.905 204,562.8622 208,562.7788 212,562.6414 216,562.4363 220,562.1501 224,561.7692 228,561.2802 232,560.6695 236,559.9235 240,559.0288 244,557.9719 248,556.7392 252,555.3172 256,553.6923 260,551.8511 264,549.78 268,547.4656 272,544.8942 276,542.0524 280,538.9267 284,535.5035 288,531.7692 292,527.7105 296,523.3137 300,518.5654 304,513.4519 308,507.9599 312,502.0757 316,495.7859 320,489.0769" fill="none" stroke="#1d7874" stroke-width="2.5"/>
+  <text x="256" y="594" font-size="12" fill="#293241" text-anchor="middle">ease-in</text>
+  <rect x="344" y="478" width="128" height="96" fill="#fffdf4" stroke="#cbbf9f"/>
+  <polyline points="344,562.9231 348,556.2141 352,549.9243 356,544.0401 360,538.5481 364,533.4346 368,528.6863 372,524.2895 376,520.2308 380,516.4965 384,513.0733 388,509.9476 392,507.1058 396,504.5344 400,502.22 404,500.1489 408,498.3077 412,496.6828 416,495.2608 420,494.0281 424,492.9712 428,492.0765 432,491.3305 436,490.7198 440,490.2308 444,489.8499 448,489.5637 452,489.3586 456,489.2212 460,489.1378 464,489.095 468,489.0792 472,489.0769" fill="none" stroke="#f2b705" stroke-width="2.5"/>
+  <text x="408" y="594" font-size="12" fill="#293241" text-anchor="middle">ease-out</text>
+  <rect x="496" y="478" width="128" height="96" fill="#fffdf4" stroke="#cbbf9f"/>
+  <polyline points="496,562.9231 500,562.9141 504,562.851 508,562.6797 512,562.3462 516,561.7963 520,560.976 524,559.8311 528,558.3077 532,556.3516 536,553.9087 540,550.9249 544,547.3462 548,543.1184 552,538.1875 556,532.4994 560,526 564,519.5006 568,513.8125 572,508.8816 576,504.6538 580,501.0751 584,498.0913 588,495.6484 592,493.6923 596,492.1689 600,491.024 604,490.2037 608,489.6538 612,489.3203 616,489.149 620,489.0859 624,489.0769" fill="none" stroke="#293241" stroke-width="2.5"/>
+  <text x="560" y="594" font-size="12" fill="#293241" text-anchor="middle">ease-in-out</text>
+  <rect x="648" y="478" width="128" height="96" fill="#fffdf4" stroke="#cbbf9f"/>
+  <polyline points="648,562.9231 652,552.529 656,543.0218 660,534.3652 664,526.5225 668,519.4572 672,513.1328 676,507.5127 680,502.5605 684,498.2396 688,494.5134 692,491.3455 696,488.6993 700,486.5382 704,484.8258 708,483.5255 712,482.6008 716,482.0152 720,481.732 724,481.7149 728,481.9272 732,482.3325 736,482.8942 740,483.5758 744,484.3407 748,485.1524 752,485.9744 756,486.7702 760,487.5032 764,488.1369 768,488.6348 772,488.9603 776,489.0769" fill="none" stroke="#7fb069" stroke-width="2.5"/>
+  <text x="712" y="594" font-size="12" fill="#293241" text-anchor="middle">back-out</text>
+  <rect x="800" y="478" width="128" height="96" fill="#fffdf4" stroke="#cbbf9f"/>
+  <polyline points="800,562.9231 804,562.3777 808,560.7416 812,558.0147 816,554.1971 820,549.2888 824,543.2897 828,536.1998 832,528.0192 836,518.7479 840,508.3858 844,496.933 848,491.3125 852,496.7166 856,501.03 860,504.2527 864,506.3846 868,507.4258 872,507.3762 876,506.2359 880,504.0048 884,500.683 888,496.2704 892,490.7671 896,491.0962 900,492.9306 904,493.6743 908,493.3272 912,491.8894 916,489.3609 920,490.0685 924,490.1181 928,489.0769" fill="none" stroke="#bc4b51" stroke-width="2.5"/>
+  <text x="864" y="594" font-size="12" fill="#293241" text-anchor="middle">bounce-out</text>
+</svg>

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" role="img" aria-label="ARA 843 Motion Graphics">
+  <rect width="240" height="240" rx="36" fill="#f7f3e8"/>
+  <rect x="34" y="52" width="150" height="118" rx="6" fill="#ffffff" opacity="0.35" stroke="#cbbf9f" transform="rotate(-5 109 111)"/>
+  <rect x="48" y="44" width="150" height="118" rx="6" fill="#ffffff" opacity="0.55" stroke="#cbbf9f" transform="rotate(3 123 103)"/>
+  <rect x="42" y="40" width="156" height="122" rx="6" fill="#fffdf4" stroke="#8a6d2f" stroke-width="3"/>
+  <circle cx="66" cy="40" r="7" fill="#f7f3e8" stroke="#8a6d2f" stroke-width="3"/>
+  <circle cx="120" cy="40" r="7" fill="#f7f3e8" stroke="#8a6d2f" stroke-width="3"/>
+  <circle cx="174" cy="40" r="7" fill="#f7f3e8" stroke="#8a6d2f" stroke-width="3"/>
+  <circle cx="86" cy="98" r="30" fill="#e4572e" opacity="0.35"/>
+  <circle cx="104" cy="98" r="30" fill="#e4572e" opacity="0.6"/>
+  <circle cx="122" cy="98" r="30" fill="#e4572e"/>
+  <polygon points="112,84 138,98 112,112" fill="#fffdf4"/>
+  <rect x="58" y="196" width="124" height="6" rx="3" fill="#1d7874"/>
+  <polygon points="58,188 66,199 58,210 50,199" fill="#fffdf4" stroke="#e4572e" stroke-width="3"/>
+  <polygon points="120,188 128,199 120,210 112,199" fill="#fffdf4" stroke="#e4572e" stroke-width="3"/>
+  <polygon points="182,188 190,199 182,210 174,199" fill="#fffdf4" stroke="#e4572e" stroke-width="3"/>
+</svg>
